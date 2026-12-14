@@ -1,48 +1,42 @@
-<h1 align="center"> DevLinks </h1>
+# DevLinks
 
-<p align="center">
-Programa exclusivo e gratuito, promovido pela Rocketseat para ensino de tecnologias WEB. <br/>
-<a href="https://lp.rocketseat.com.br/devlinks/inscricao?utm_source=github&utm_medium=descricao&utm_campaign=capture-devlinks&utm_term=organic&utm_content=descricao-github-mayk-brito">Estude esse projeto em formato de vídeo clicando aqui.</a>
-</p>
+Página pessoal de links do Luis Prado, usada como cartão de visitas online. Reúne em um único lugar os acessos ao GitHub, ao currículo em PDF e ao LinkedIn.
 
-<p align="center">
-  <a href="#-tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-projeto">Projeto</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-layout">Layout</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#memo-licença">Licença</a>
-</p>
+Projeto desenvolvido a partir do programa DevLinks, da Rocketseat, voltado ao ensino de tecnologias web.
 
-<p align="center">
-  <img alt="License" src="https://img.shields.io/static/v1?label=license&message=MIT&color=49AA26&labelColor=000000">
-</p>
+## O que a página faz
 
-<br>
+- Exibe foto de perfil e identificação do autor
+- Lista os links principais: portfólio no GitHub, currículo e LinkedIn
+- Oferece alternância entre tema claro e tema escuro, com animação no botão de troca
+- Adapta o fundo e o layout para telas de celular e de computador
+- Mostra ícones de acesso rápido ao GitHub e ao LinkedIn
 
-<p align="center">
-  <img alt="projeto DevLinks" src=".github/Background.png" width="100%">
-</p>
+## Tecnologias
 
-## 🚀 Tecnologias
+- HTML
+- CSS, com variáveis para os dois temas, efeito de vidro com `backdrop-filter` e media query para telas maiores
+- JavaScript, para alternar a classe do tema na página
+- Fonte Inter e ícones Ionicons
 
-Esse projeto foi desenvolvido com as seguintes tecnologias:
+## Como rodar
 
-- HTML e CSS
-- JavaScript
-- Git e Github
-- Figma
+Não há etapa de instalação nem de build. Basta clonar o repositório e abrir o arquivo `index.html` no navegador:
 
-## 💻 Projeto
+```bash
+git clone https://github.com/LowM1nt/DevLinks.git
+cd DevLinks
+```
 
-O DevLinks é um agregador de links para usar como cartão de visitas online.
+Depois, abra o `index.html` diretamente ou sirva a pasta com qualquer servidor estático, por exemplo a extensão Live Server do VS Code.
 
-## 🔖 Layout
+## O que foi aprendido
 
-Você pode visualizar o layout do projeto através [DESSE LINK](https://www.figma.com/community/file/1187422022288947321). É necessário ter conta no [Figma](https://figma.com) para acessá-lo.
+- Estruturar uma página completa apenas com HTML, CSS e JavaScript
+- Usar variáveis de CSS para trocar todo o tema com uma única classe
+- Trabalhar responsividade com media queries, trocando imagens de fundo conforme a largura da tela
+- Criar animações simples com `@keyframes` e transições de hover
 
-## :memo: Licença
+## Licença
 
-Esse projeto está sob a licença MIT.
-
----
-
-Feito com ♥ by Rocketseat :wave: [Participe da nossa comunidade!](https://discord.gg/rocketseat)
+Projeto sob a licença MIT, conforme o programa original da Rocketseat.
